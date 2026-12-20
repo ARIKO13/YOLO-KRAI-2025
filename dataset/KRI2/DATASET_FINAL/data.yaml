@@ -1,0 +1,7 @@
+# Dataset final: 2 kelas (rill, fek)
+path: .
+train: images/train
+val: images/val
+
+nc: 2
+names: ['rill', 'fek']
